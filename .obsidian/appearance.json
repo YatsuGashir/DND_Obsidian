@@ -1,0 +1,9 @@
+{
+  "showRibbon": false,
+  "cssTheme": "Fancy-a-Story",
+  "accentColor": "",
+  "enabledCssSnippets": [
+    "ITS-STATBLOCK-SNIPPET"
+  ],
+  "theme": "system"
+}
