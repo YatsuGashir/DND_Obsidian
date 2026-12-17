@@ -27,7 +27,7 @@
   "treeStructure": false,
   "gitServerPasswordSecret": "",
   "refreshSourceControl": true,
-  "basePath": "Test",
+  "basePath": "",
   "differentIntervalCommitAndPush": false,
   "changedFilesInStatusBar": false,
   "limitToVault": false,
